@@ -1,0 +1,112 @@
+{
+ "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
+ "photos": [
+  {
+   "file": "photo-f58792887.webp",
+   "files": [
+    "photo-f58792887-500.webp",
+    "photo-f58792887-960.webp",
+    "photo-f58792887.webp"
+   ],
+   "id": "f58792887",
+   "alt": "Chef's Station (Unsplash)",
+   "by": "Todd Quackenbush toddquackenbush",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Chef%27s_Station_(Unsplash).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f186101308.webp",
+   "files": [
+    "photo-f186101308-500.webp",
+    "photo-f186101308-960.webp",
+    "photo-f186101308.webp"
+   ],
+   "id": "f186101308",
+   "alt": "Chef cuts a piece of grilled meat on a wooden board in a kitchen setting",
+   "by": "Shixart1985",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Chef_cuts_a_piece_of_grilled_meat_on_a_wooden_board_in_a_kitchen_setting.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f203372142.webp",
+   "files": [
+    "photo-f203372142-500.webp",
+    "photo-f203372142-960.webp",
+    "photo-f203372142-1280.webp",
+    "photo-f203372142.webp",
+    "photo-f203372142-780x975.webp"
+   ],
+   "id": "f203372142",
+   "alt": "Cub Bar & Restaurant, Hoxton",
+   "by": "Cub Bar & Restaurant, Hoxton",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cub_Bar_%26_Restaurant,_Hoxton.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f104904049.webp",
+   "files": [
+    "photo-f104904049-500.webp",
+    "photo-f104904049-960.webp",
+    "photo-f104904049.webp"
+   ],
+   "id": "f104904049",
+   "alt": "2021 - Dime Restaurant and Bar - 06 - Allentown PA",
+   "by": "Atwngirl",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2021_-_Dime_Restaurant_and_Bar_-_06_-_Allentown_PA.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f156981460.webp",
+   "files": [
+    "photo-f156981460-500.webp",
+    "photo-f156981460-960.webp",
+    "photo-f156981460.webp"
+   ],
+   "id": "f156981460",
+   "alt": "Lomo Salteado",
+   "by": "PapiPijuan",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lomo_Salteado.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-m189498721.webp",
+   "files": [
+    "photo-m189498721-500.webp",
+    "photo-m189498721-960.webp",
+    "photo-m189498721.webp"
+   ],
+   "id": "m189498721",
+   "alt": "A tray of four coffees carried along a wooden bar, the waiter's face out of frame",
+   "by": "Shixart1985",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Serving_coffee_in_a_cafe_during_the_morning_hours_with_a_waiter_carrying_a_tray_of_drinks_for_customers.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-m61713103.webp",
+   "files": [
+    "photo-m61713103-500.webp",
+    "photo-m61713103-960.webp",
+    "photo-m61713103.webp"
+   ],
+   "id": "m61713103",
+   "alt": "Filter coffee dripping into a glass server on a scale, kettles behind, warm low light",
+   "by": "Thomas Martinsen",
+   "licence": "CC0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Drip_brewing_(Unsplash).jpg",
+   "source": "Wikimedia Commons"
+  }
+ ]
+}
